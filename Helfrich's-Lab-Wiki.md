@@ -1,6 +1,3 @@
-# Helfrich's Lab Wiki
-
-
 A place to search for the answer of life, the universe, and everything.
 
 ***
